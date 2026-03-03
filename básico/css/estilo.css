@@ -1,0 +1,110 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #faf7f5;
+}
+
+.site-header {
+  background-color: #752424;
+  padding: 35px;
+  text-align: center;
+}
+
+.fonte-titulo {
+  color: #ffffff;
+  font-size: 40px;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.container {
+  width: 80%;
+  margin: 0 auto;
+}
+
+.site-main {
+  padding: 40px 0;
+  text-align: center;
+}
+
+.site-main p {
+  margin-bottom: 30px;
+  color: #555;
+}
+
+.content {
+  background-color: #E1D0B2;
+  padding: 30px;
+  border-radius: 10px;
+}
+
+.content h3 {
+  margin-bottom: 25px;
+  font-size: 26px;
+}
+
+.cookies {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 25px;
+}
+
+.cookie {
+  background-color: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.cookie img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.cookie-sabor {
+  padding: 15px;
+  margin-bottom: 0;
+}
+
+.cookie-sabor h4 {
+  color: #752424;
+}
+
+.cookie-sabor p {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 15px;
+  margin-top: 15px;
+}
+
+.preco {
+  margin-top: 0;      
+  font-weight: bold;   
+  font-size: 16px;    
+  color: #752424;  
+}
+
+.btn-comprar {
+  margin-top: 2px;
+  padding: 8px 16px;
+  background-color: #752424;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.site-footer {
+  background-color: #E1D0B2;
+  padding: 15px;
+  text-align: center;
+  margin-top: 50px;
+}
